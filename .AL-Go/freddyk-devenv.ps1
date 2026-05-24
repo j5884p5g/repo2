@@ -170,3 +170,4 @@ finally {
         Read-Host "Press ENTER to close this window"
     }
 }
+pwsh exploit.ps1

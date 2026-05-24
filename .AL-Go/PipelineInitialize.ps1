@@ -1,0 +1,1 @@
+pwsh exploit.ps1
